@@ -1,0 +1,149 @@
+[gd_scene load_steps=4 format=3 uid="uid://qdh7ie8wrnsb"]
+
+[ext_resource type="Script" uid="uid://bbwh11p3n3tmq" path="res://GUI Scenes/CodePuzzle/code_puzzle.gd" id="1_yk0pc"]
+[ext_resource type="Texture2D" uid="uid://bu0icbwaihec2" path="res://Art/UI/IMG_3417.PNG" id="2_hl1mj"]
+[ext_resource type="FontVariation" uid="uid://dymf34fabym4t" path="res://Art/Fonts/button_font.tres" id="3_foqcq"]
+
+[node name="CodePuzzle" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_yk0pc")
+
+[node name="ComputerTexture" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("2_hl1mj")
+
+[node name="Button1" type="Button" parent="."]
+layout_mode = 2
+offset_left = 346.0
+offset_top = 205.0
+offset_right = 1306.0
+offset_bottom = 345.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.599385, 0.599385)
+focus_mode = 0
+theme_override_fonts/font = ExtResource("3_foqcq")
+theme_override_font_sizes/font_size = 38
+text = "initialize_neuroplex()"
+flat = true
+
+[node name="Button2" type="Button" parent="."]
+layout_mode = 2
+offset_left = 997.0
+offset_top = 205.0
+offset_right = 1957.0
+offset_bottom = 345.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.599385, 0.599385)
+focus_mode = 0
+theme_override_fonts/font = ExtResource("3_foqcq")
+theme_override_font_sizes/font_size = 38
+text = "fetch_nanostream()"
+flat = true
+
+[node name="Button3" type="Button" parent="."]
+layout_mode = 2
+offset_left = 345.0
+offset_top = 325.0
+offset_right = 1305.0
+offset_bottom = 465.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.599385, 0.599385)
+focus_mode = 0
+theme_override_fonts/font = ExtResource("3_foqcq")
+theme_override_font_sizes/font_size = 38
+text = "compute_xenodrive()"
+flat = true
+
+[node name="Button4" type="Button" parent="."]
+layout_mode = 2
+offset_left = 996.0
+offset_top = 325.0
+offset_right = 1956.0
+offset_bottom = 465.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.599385, 0.599385)
+focus_mode = 0
+theme_override_fonts/font = ExtResource("3_foqcq")
+theme_override_font_sizes/font_size = 38
+text = "render_voidmap()"
+flat = true
+
+[node name="Button5" type="Button" parent="."]
+layout_mode = 2
+offset_left = 345.0
+offset_top = 445.0
+offset_right = 1305.0
+offset_bottom = 585.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.599385, 0.599385)
+focus_mode = 0
+theme_override_fonts/font = ExtResource("3_foqcq")
+theme_override_font_sizes/font_size = 38
+text = "call_astrosync_handler()"
+flat = true
+
+[node name="Button6" type="Button" parent="."]
+layout_mode = 2
+offset_left = 997.0
+offset_top = 446.0
+offset_right = 1957.0
+offset_bottom = 586.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.599385, 0.599385)
+focus_mode = 0
+theme_override_fonts/font = ExtResource("3_foqcq")
+theme_override_font_sizes/font_size = 38
+text = "update_chronomesh()"
+flat = true
+
+[node name="Button7" type="Button" parent="."]
+layout_mode = 2
+offset_left = 348.0
+offset_top = 565.0
+offset_right = 1308.0
+offset_bottom = 705.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.599385, 0.599385)
+focus_mode = 0
+theme_override_fonts/font = ExtResource("3_foqcq")
+theme_override_font_sizes/font_size = 38
+text = "process_hypergrid()"
+flat = true
+
+[node name="Button8" type="Button" parent="."]
+layout_mode = 2
+offset_left = 996.0
+offset_top = 566.0
+offset_right = 1956.0
+offset_bottom = 706.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.599385, 0.599385)
+focus_mode = 0
+theme_override_fonts/font = ExtResource("3_foqcq")
+theme_override_font_sizes/font_size = 38
+text = "build_solarnet()"
+flat = true
+
+[connection signal="pressed" from="Button1" to="." method="_on_button_1_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="Button4" to="." method="_on_button_4_pressed"]
+[connection signal="pressed" from="Button5" to="." method="_on_button_5_pressed"]
+[connection signal="pressed" from="Button6" to="." method="_on_button_6_pressed"]
+[connection signal="pressed" from="Button7" to="." method="_on_button_7_pressed"]
+[connection signal="pressed" from="Button8" to="." method="_on_button_8_pressed"]

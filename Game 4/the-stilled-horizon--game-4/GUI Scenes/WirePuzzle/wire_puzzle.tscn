@@ -1,0 +1,151 @@
+[gd_scene load_steps=12 format=3 uid="uid://cst1148dcwxrl"]
+
+[ext_resource type="Script" uid="uid://cqsjcw0bwjh5o" path="res://GUI Scenes/WirePuzzle/wire_puzzle.gd" id="1_1ffao"]
+[ext_resource type="Texture2D" uid="uid://dejm7n7y6cucn" path="res://Art/UI/WireMinigame/IMG_3397.PNG" id="1_yipr3"]
+[ext_resource type="Texture2D" uid="uid://bla3kyocfqm2h" path="res://Art/UI/WireMinigame/IMG_3398.PNG" id="2_1ffao"]
+[ext_resource type="Texture2D" uid="uid://cadxhixqvxg1j" path="res://Art/UI/WireMinigame/IMG_3399.PNG" id="3_r4ovn"]
+[ext_resource type="Texture2D" uid="uid://dic4fdi0x2kf2" path="res://Art/UI/WireMinigame/IMG_3401.PNG" id="4_ylac5"]
+[ext_resource type="Texture2D" uid="uid://bn7p370l2hoi" path="res://Art/UI/WireMinigame/IMG_3400.PNG" id="5_kxylq"]
+[ext_resource type="Texture2D" uid="uid://bf1f8st133fug" path="res://Art/UI/WireMinigame/IMG_3403.PNG" id="6_igbio"]
+[ext_resource type="Texture2D" uid="uid://gx4x062wpi4w" path="res://Art/UI/WireMinigame/IMG_3405.PNG" id="7_562ar"]
+[ext_resource type="Texture2D" uid="uid://cpyw8lchwwr5m" path="res://Art/UI/WireMinigame/IMG_3404.PNG" id="8_twyvv"]
+[ext_resource type="Texture2D" uid="uid://clu51pqqbg16m" path="res://Art/UI/WireMinigame/IMG_3402.PNG" id="9_7ik2d"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jq4s5"]
+radius = 58.0
+
+[node name="Wire Puzzle" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 0
+script = ExtResource("1_1ffao")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+offset_right = 1920.0
+offset_bottom = 1094.0
+texture = ExtResource("1_yipr3")
+
+[node name="Broken Green" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("2_1ffao")
+
+[node name="Broken Red" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("3_r4ovn")
+
+[node name="Broken Yellow" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("4_ylac5")
+
+[node name="Broken Blue" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("5_kxylq")
+
+[node name="Fixed Yellow" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("8_twyvv")
+
+[node name="Fixed Red" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("7_562ar")
+
+[node name="Fixed Blue" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("9_7ik2d")
+
+[node name="Fixed Green" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("6_igbio")
+
+[node name="RedLeft" type="Area2D" parent="."]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RedLeft"]
+position = Vector2(1028, 270)
+shape = SubResource("CircleShape2D_jq4s5")
+debug_color = Color(0.987749, 0, 0.309634, 0.42)
+
+[node name="RedRight" type="Area2D" parent="."]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RedRight"]
+position = Vector2(1418, 610)
+shape = SubResource("CircleShape2D_jq4s5")
+debug_color = Color(0.987749, 0, 0.309634, 0.42)
+
+[node name="GreenLeft" type="Area2D" parent="."]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="GreenLeft"]
+position = Vector2(1028, 439)
+shape = SubResource("CircleShape2D_jq4s5")
+debug_color = Color(3.85046e-07, 0.641934, 0.326574, 0.42)
+
+[node name="GreenRight" type="Area2D" parent="."]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="GreenRight"]
+position = Vector2(1417, 770)
+shape = SubResource("CircleShape2D_jq4s5")
+debug_color = Color(3.85046e-07, 0.641934, 0.326574, 0.42)
+
+[node name="BlueLeft" type="Area2D" parent="."]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BlueLeft"]
+position = Vector2(1027, 608)
+shape = SubResource("CircleShape2D_jq4s5")
+debug_color = Color(0.0252032, 0.526193, 1, 0.42)
+
+[node name="BlueRight" type="Area2D" parent="."]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BlueRight"]
+position = Vector2(1417, 441)
+shape = SubResource("CircleShape2D_jq4s5")
+debug_color = Color(0.0252032, 0.526193, 1, 0.42)
+
+[node name="YellowLeft" type="Area2D" parent="."]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YellowLeft"]
+position = Vector2(1028, 767)
+shape = SubResource("CircleShape2D_jq4s5")
+debug_color = Color(0.586374, 0.549395, 3.85046e-07, 0.42)
+
+[node name="YellowRight" type="Area2D" parent="."]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YellowRight"]
+position = Vector2(1420, 273)
+shape = SubResource("CircleShape2D_jq4s5")
+debug_color = Color(0.586374, 0.549395, 3.85046e-07, 0.42)

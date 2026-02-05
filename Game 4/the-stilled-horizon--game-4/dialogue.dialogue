@@ -1,0 +1,46 @@
+~ start
+=> END!
+
+~ start_dialogue1
+Frank: That was a close one! Now that we have the materials that we need we can finally fix the machine. But first, I need you to go into the storage room and get us some tools to work with.
+=> END!
+
+~ repeat_dialogue1
+Frank: Go into the storage room and get us some tools to work with.
+=> END!
+
+~ start_dialogue2
+Aria: Oh no! Draven is trying to get into the lab and stop us! You need to head back into the storage room and fix the circuit breaker to get our security system up and running again!
+=> END!
+
+~ repeat_dialogue2
+Aria: Head back into the storage room and fix the circuit breaker!
+=> END!
+
+~ start_dialogue3
+Frank: Now that Draven is dealt with, we can finally put the machine back together again! Place the parts that we recovered in to machine.
+=> END!
+
+~ repeat_dialogue3
+Frank: Place the parts that we recovered in to machine.
+=> END!
+
+~ start_dialogue4
+Frank: Hmm, the parts are in the right spot, but the machine must be properly calibrated before they will be accepted by the software. Go ahead and calibrate the machine now.
+=> END!
+
+~ repeat_dialogue4
+Frank: Go ahead and calibrate the machine now.
+=> END!
+
+~ start_dialogue5
+Frank: Great, the machine appears to be working perfectly! Now enter our office and initialize the bootup sequence on the computer. Then, the machine should turn on and fix this mess.
+=> END!
+
+~ repeat_dialogue5
+Frank: Enter our office and initialize the bootup sequence on the computer.
+=> END!
+
+~ start_dialogue6
+Frank: We did it! We finally unfroze the city!!!
+=> END!

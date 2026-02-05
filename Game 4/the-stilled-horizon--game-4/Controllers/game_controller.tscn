@@ -1,0 +1,90 @@
+[gd_scene load_steps=15 format=3 uid="uid://dpklr0ra1sfr8"]
+
+[ext_resource type="Script" uid="uid://bihmhkal5ruig" path="res://Controllers/game_controller.gd" id="1_k8jwr"]
+[ext_resource type="PackedScene" uid="uid://bl55lbew2h7k3" path="res://World Scenes/lab_room.tscn" id="2_aq2yr"]
+[ext_resource type="PackedScene" uid="uid://b1gn7h2xk075r" path="res://World Scenes/storage_room.tscn" id="3_5yjvb"]
+[ext_resource type="PackedScene" uid="uid://bowogcf8ltm30" path="res://Controllers/player.tscn" id="3_sct8s"]
+[ext_resource type="PackedScene" uid="uid://d78nlnum3fj2" path="res://World Scenes/office_room.tscn" id="4_05mre"]
+[ext_resource type="PackedScene" uid="uid://bs5x68m85g6uv" path="res://Interactions/frank.tscn" id="6_3x8ev"]
+[ext_resource type="PackedScene" uid="uid://cst1148dcwxrl" path="res://GUI Scenes/WirePuzzle/wire_puzzle.tscn" id="6_12v4h"]
+[ext_resource type="PackedScene" uid="uid://ct151glq27f6r" path="res://GUI Scenes/DragPuzzle/drag_puzzle.tscn" id="7_g81oh"]
+[ext_resource type="PackedScene" uid="uid://m3ftpl0yvw2l" path="res://Interactions/aria.tscn" id="7_yy2np"]
+[ext_resource type="PackedScene" uid="uid://qdh7ie8wrnsb" path="res://GUI Scenes/CodePuzzle/code_puzzle.tscn" id="9_0ye34"]
+[ext_resource type="Script" uid="uid://bol35top8lq13" path="res://Controllers/game_checker.gd" id="9_fkdab"]
+[ext_resource type="PackedScene" uid="uid://jraam2somp1f" path="res://GUI Scenes/DialPuzzle/dial_puzzle.tscn" id="9_xirr3"]
+[ext_resource type="AudioStream" uid="uid://mfgwcjp4ufre" path="res://sfx/Karl Casey - Race Against Sunset.mp3" id="13_x50ju"]
+[ext_resource type="AudioStream" uid="uid://ph7tmpe287cw" path="res://sfx/success-1-6297.mp3" id="14_o3snk"]
+
+[node name="GameController" type="Node2D" node_paths=PackedStringArray("world_2d", "gui")]
+y_sort_enabled = true
+script = ExtResource("1_k8jwr")
+world_2d = NodePath("World2D")
+gui = NodePath("CanvasLayer/GUI")
+
+[node name="World2D" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="LabRoom" parent="World2D" instance=ExtResource("2_aq2yr")]
+
+[node name="OfficeRoom" parent="World2D" instance=ExtResource("4_05mre")]
+visible = false
+
+[node name="StorageRoom" parent="World2D" instance=ExtResource("3_5yjvb")]
+visible = false
+
+[node name="Player" parent="." instance=ExtResource("3_sct8s")]
+y_sort_enabled = true
+position = Vector2(418, 354)
+
+[node name="Frank" parent="." instance=ExtResource("6_3x8ev")]
+position = Vector2(554, 91)
+
+[node name="Aria" parent="." instance=ExtResource("7_yy2np")]
+position = Vector2(100, 53)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="GUI" type="Control" parent="CanvasLayer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1920.0
+offset_bottom = -1080.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="WirePuzzle" parent="CanvasLayer/GUI" instance=ExtResource("6_12v4h")]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+
+[node name="DialPuzzle" parent="CanvasLayer/GUI" instance=ExtResource("9_xirr3")]
+visible = false
+layout_mode = 1
+
+[node name="DragPuzzle" parent="CanvasLayer/GUI" instance=ExtResource("7_g81oh")]
+visible = false
+layout_mode = 1
+
+[node name="CodePuzzle" parent="CanvasLayer/GUI" instance=ExtResource("9_0ye34")]
+visible = false
+layout_mode = 1
+
+[node name="GameStateManager" type="Node" parent="." node_paths=PackedStringArray("game_controller")]
+script = ExtResource("9_fkdab")
+game_controller = NodePath("..")
+
+[node name="Music" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("13_x50ju")
+volume_db = -2.0
+
+[node name="WinSFX" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("14_o3snk")
+volume_db = 3.0
+
+[connection signal="play_win" from="." to="." method="_on_play_win"]

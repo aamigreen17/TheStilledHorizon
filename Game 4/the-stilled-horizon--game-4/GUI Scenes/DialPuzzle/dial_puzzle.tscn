@@ -1,0 +1,46 @@
+[gd_scene load_steps=6 format=3 uid="uid://jraam2somp1f"]
+
+[ext_resource type="Script" uid="uid://dt61160gna2h2" path="res://GUI Scenes/DialPuzzle/frequency_wave.gd" id="1_1osnc"]
+[ext_resource type="Script" uid="uid://cmbb8np1ukvyg" path="res://GUI Scenes/DialPuzzle/dial_puzzle.gd" id="1_2hp70"]
+[ext_resource type="Texture2D" uid="uid://bc7k0s1pvcwha" path="res://Art/UI/DialMinigame/IMG_3418.PNG" id="1_sk2d6"]
+[ext_resource type="Texture2D" uid="uid://dxhccdd268phu" path="res://Art/UI/DialMinigame/IMG_3419.PNG" id="2_6lcwn"]
+[ext_resource type="Script" uid="uid://r2aimbomvnsj" path="res://GUI Scenes/DialPuzzle/dial.gd" id="3_w6bq2"]
+
+[node name="DialPuzzle" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2hp70")
+
+[node name="Machine" type="TextureRect" parent="."]
+layout_mode = 1
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("1_sk2d6")
+
+[node name="Dial" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 1216.0
+offset_top = 192.0
+offset_right = 1513.0
+offset_bottom = 489.0
+pivot_offset = Vector2(148, 148)
+texture = ExtResource("2_6lcwn")
+script = ExtResource("3_w6bq2")
+
+[node name="FrequencyWave" type="Line2D" parent="."]
+position = Vector2(0, -96)
+points = PackedVector2Array(366, 576, 928, 528, 1016, 512, 1008, 584, 1136, 568)
+width = 4.0
+default_color = Color(1, 0, 0, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+sharp_limit = 10000.0
+round_precision = 32
+script = ExtResource("1_1osnc")
+starting_pos = Vector2i(366, 576)
+ending_pos = Vector2i(1136, 576)

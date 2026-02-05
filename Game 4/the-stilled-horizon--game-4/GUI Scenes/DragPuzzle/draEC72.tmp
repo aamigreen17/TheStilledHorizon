@@ -1,0 +1,38 @@
+[gd_scene load_steps=4 format=3 uid="uid://ct151glq27f6r"]
+
+[ext_resource type="PackedScene" uid="uid://c6p3jaaw3a5yb" path="res://GUI Scenes/DragMinigame/drag_slot.tscn" id="1_gsb0f"]
+[ext_resource type="Script" path="res://GUI Scenes/DragMinigame/drag_minigame.gd" id="1_j3der"]
+[ext_resource type="Texture2D" uid="uid://cwlnhckhn5edj" path="res://GUI Scenes/DragMinigame/SpriteResource/godot_icon.tres" id="2_hou3b"]
+
+[node name="DragMinigame" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_j3der")
+
+[node name="DragSlot" parent="." instance=ExtResource("1_gsb0f")]
+layout_mode = 0
+offset_left = 168.0
+offset_top = 128.0
+offset_right = 208.0
+offset_bottom = 168.0
+texture = ExtResource("2_hou3b")
+original_texture = ExtResource("2_hou3b")
+
+[node name="DragSlot2" parent="." instance=ExtResource("1_gsb0f")]
+layout_mode = 0
+offset_left = 352.0
+offset_top = 128.0
+offset_right = 392.0
+offset_bottom = 168.0
+
+[node name="DragSlot3" parent="." instance=ExtResource("1_gsb0f")]
+layout_mode = 0
+offset_left = 560.0
+offset_top = 208.0
+offset_right = 600.0
+offset_bottom = 248.0
+id_type = 1

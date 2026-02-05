@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://c6p3jaaw3a5yb"]
+
+[ext_resource type="Script" uid="uid://ue5e30l20jux" path="res://GUI Scenes/DragPuzzle/drag_slot.gd" id="1_m7f2y"]
+
+[node name="DragSlot" type="TextureRect"]
+offset_right = 40.0
+offset_bottom = 40.0
+expand_mode = 1
+script = ExtResource("1_m7f2y")

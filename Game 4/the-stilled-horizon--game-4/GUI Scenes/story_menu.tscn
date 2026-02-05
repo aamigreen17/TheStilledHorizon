@@ -1,0 +1,97 @@
+[gd_scene load_steps=9 format=3 uid="uid://32fc1ftb3a3v"]
+
+[ext_resource type="Script" uid="uid://cpxr6gxixsdy1" path="res://GUI Scenes/story_menu.gd" id="1_5t7qd"]
+[ext_resource type="FontFile" uid="uid://douf64yn2xdd7" path="res://Art/Fonts/Xirod.otf" id="2_4266u"]
+[ext_resource type="Texture2D" uid="uid://bvi3a3fpuyss5" path="res://Art/PowerPlant.PNG" id="2_iu0cp"]
+[ext_resource type="StyleBox" uid="uid://cyp2uvm4y7osa" path="res://Art/ButtonThemeOverride/focus.tres" id="3_jl6at"]
+[ext_resource type="StyleBox" uid="uid://cl75erglp700o" path="res://Art/ButtonThemeOverride/hover_pressed.tres" id="4_323bx"]
+[ext_resource type="StyleBox" uid="uid://0onhjc301aup" path="res://Art/ButtonThemeOverride/hover.tres" id="5_0gr6t"]
+[ext_resource type="StyleBox" uid="uid://cacjfgonem3xt" path="res://Art/ButtonThemeOverride/pressed.tres" id="6_wqlnj"]
+[ext_resource type="StyleBox" uid="uid://duo36goxfpmih" path="res://Art/ButtonThemeOverride/normal.tres" id="7_jc4wq"]
+
+[node name="StoryMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5t7qd")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_iu0cp")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -384.0
+offset_top = 56.0
+offset_right = 384.0
+offset_bottom = 136.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_4266u")
+theme_override_font_sizes/font_size = 60
+text = "Story So Far"
+horizontal_alignment = 1
+
+[node name="Description" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -732.0
+offset_top = -260.0
+offset_right = 733.0
+offset_bottom = 268.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_4266u")
+theme_override_font_sizes/font_size = 30
+text = "Jace, Frank and Aria made it back to the lab 
+with the remaining parts to rebuild the Quantum Cascade. 
+They don't have much time, as Draven 
+and his goons are still after them.
+
+Help Frank and Aria rebuild the Quantum Cascade, 
+stop Draven from entering the lab, and
+ fire up the machine to save the city!"
+horizontal_alignment = 1
+
+[node name="ReturnButton" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 64.0
+offset_top = -184.0
+offset_right = 512.0
+offset_bottom = -48.0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_4266u")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/focus = ExtResource("3_jl6at")
+theme_override_styles/hover_pressed = ExtResource("4_323bx")
+theme_override_styles/hover = ExtResource("5_0gr6t")
+theme_override_styles/pressed = ExtResource("6_wqlnj")
+theme_override_styles/normal = ExtResource("7_jc4wq")
+text = "Return"
+
+[connection signal="pressed" from="ReturnButton" to="." method="_on_return_button_pressed"]

@@ -1,0 +1,103 @@
+[gd_scene load_steps=9 format=3 uid="uid://4lk5ocu21bcv"]
+
+[ext_resource type="FontFile" uid="uid://douf64yn2xdd7" path="res://Art/Fonts/Xirod.otf" id="1_kfuf3"]
+[ext_resource type="Script" uid="uid://djbptra3krj4" path="res://GUI Scenes/game_complete.gd" id="1_o47jj"]
+[ext_resource type="Texture2D" uid="uid://bvi3a3fpuyss5" path="res://Art/PowerPlant.PNG" id="2_f0xnf"]
+[ext_resource type="StyleBox" uid="uid://cyp2uvm4y7osa" path="res://Art/ButtonThemeOverride/focus.tres" id="3_iskkt"]
+[ext_resource type="StyleBox" uid="uid://cl75erglp700o" path="res://Art/ButtonThemeOverride/hover_pressed.tres" id="4_yo0o5"]
+[ext_resource type="StyleBox" uid="uid://0onhjc301aup" path="res://Art/ButtonThemeOverride/hover.tres" id="5_yh3ck"]
+[ext_resource type="StyleBox" uid="uid://cacjfgonem3xt" path="res://Art/ButtonThemeOverride/pressed.tres" id="6_snkre"]
+[ext_resource type="StyleBox" uid="uid://duo36goxfpmih" path="res://Art/ButtonThemeOverride/normal.tres" id="7_6as2e"]
+
+[node name="GameComplete" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_o47jj")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_f0xnf")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -384.0
+offset_top = 56.0
+offset_right = 384.0
+offset_bottom = 136.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("1_kfuf3")
+theme_override_font_sizes/font_size = 60
+text = "Congratulations"
+horizontal_alignment = 1
+
+[node name="Description" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -732.0
+offset_top = -260.0
+offset_right = 733.0
+offset_bottom = 268.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_kfuf3")
+theme_override_font_sizes/font_size = 30
+text = "A pulse of energy bursts out of the cascade knocking 
+everyone back. Frank helps Jace up and 
+step outside. The sun started to set, and the city is no 
+longer prozen.
+
+Draven has given up his plan to take over the city
+and has disappeared without a trace.
+
+Frank and Aria continue to help others get back 
+into their daily life. For a chance at his second life,
+Jace now works as an apprentice under Frank to help the
+city get back to iwhere it once was.
+
+The End"
+horizontal_alignment = 1
+
+[node name="ReturnButton" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 64.0
+offset_top = -184.0
+offset_right = 512.0
+offset_bottom = -48.0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("1_kfuf3")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/focus = ExtResource("3_iskkt")
+theme_override_styles/hover_pressed = ExtResource("4_yo0o5")
+theme_override_styles/hover = ExtResource("5_yh3ck")
+theme_override_styles/pressed = ExtResource("6_snkre")
+theme_override_styles/normal = ExtResource("7_6as2e")
+text = "Return"
+
+[connection signal="pressed" from="ReturnButton" to="." method="_on_return_button_pressed"]

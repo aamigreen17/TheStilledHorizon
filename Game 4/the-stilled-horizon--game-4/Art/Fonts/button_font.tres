@@ -1,0 +1,8 @@
+[gd_resource type="FontVariation" load_steps=2 format=3 uid="uid://dymf34fabym4t"]
+
+[sub_resource type="SystemFont" id="SystemFont_wau81"]
+font_names = PackedStringArray("Monospace")
+font_weight = 800
+
+[resource]
+base_font = SubResource("SystemFont_wau81")

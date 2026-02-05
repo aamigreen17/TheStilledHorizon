@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://wx4dauf0lsec"]
+
+[ext_resource type="Script" uid="uid://lo375km0dig0" path="res://Interactions/drop_position.gd" id="1_m55mv"]
+
+[node name="DropPosition" type="Marker2D" groups=["DragMiniGameZone"]]
+script = ExtResource("1_m55mv")
